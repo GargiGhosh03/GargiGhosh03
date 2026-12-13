@@ -8,14 +8,14 @@ Welcome to my GitHub! I'm an AI researcher passionate about building intelligent
 
 ## 🔬 Research Interests
 
-* 🧠 Computational Neuroscience
 * 🤖 Foundation Models & Cognitive AI
 * 👁️ Computer Vision
 * 🩺 Biomedical AI & Medical Image Analysis
-* 🧬 Deep Learning for Healthcare
+* 🧬 Deep Learning
 * 📊 Representation Learning
 * 🔍 Explainable & Trustworthy AI
 * 🌐 Multimodal Machine Learning
+* * 🧠 Computational Neuroscience
 ---
 
 ## 📫 Connect With Me
