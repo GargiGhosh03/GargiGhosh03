@@ -21,7 +21,6 @@ Welcome to my GitHub! I'm an AI researcher passionate about building intelligent
 ## 📫 Connect With Me
 
 * 📧 **Email:** **[ghosh.gargi001@gmail.com](mailto:ghosh.gargi001@gmail.com)**
-* 📷 **Instagram:** https://www.instagram.com/delicate_echoes/
 
 ---
 
