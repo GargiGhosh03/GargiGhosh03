@@ -2,7 +2,7 @@
 
 ### AI Researcher | Machine Learning | Computer Vision | Representation Learning | Deep Learning
 
-Welcome to my GitHub! I'm an AI researcher passionate about building intelligent systems at the intersection of **Artificial Intelligence**, **Deep learning**, **Computer Vision**, and **Computational Neuroscience**. My work focuses on developing AI that is not only accurate and scalable but also interpretable, robust, and inspired by principles of biological intelligence.
+Welcome to my GitHub! I'm an AI researcher passionate about building intelligent systems. My work focuses on developing AI that is not only accurate and scalable but also interpretable, robust, and inspired by principles of biological intelligence.
 
 
 ## 📫 Connect With Me
